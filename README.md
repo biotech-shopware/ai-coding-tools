@@ -69,7 +69,7 @@ See [full documentation](./plugins/dev-tooling/README.md) for configuration and 
 
 ### shopware-knowledge
 
-Version-aware Shopware 6.6/6.7 guidance for backend/DAL, storefront, administration, CMS, cart and checkout, payments and recurring commerce, caching, queues, indexing, translations, accessibility, and tests. Ships the `shopware-development` skill with concrete examples and source/applicability metadata.
+Version-aware Shopware 6.6/6.7 guidance for backend/DAL, storefront, administration, CMS, cart and checkout, payments and recurring commerce, caching, queues, indexing, translations, accessibility, and tests. Ships the `shopware-development` skill with concrete examples and source anchors.
 
 ```bash
 /plugin install shopware-knowledge@shopware-ai-coding-tools
@@ -79,7 +79,7 @@ codex plugin add shopware-knowledge@shopware-ai-coding-tools
 
 Ask a Shopware development or review question, or invoke `/shopware-knowledge:shopware-development` in Claude Code or `$shopware-development` in Codex. No MCP server, hooks, credentials, or other plugin is required. Specialized workflows remain with `test-writing`, `contributor-writing`, `shopware-documentation`, and `shopware-env`; the knowledge skill does not replace them.
 
-See [full documentation](./plugins/shopware-knowledge/README.md) for scope and portable export, and [maintenance guidance](./plugins/shopware-knowledge/AGENTS.md) for package checks and fixed evaluation fixtures.
+See [full documentation](./plugins/shopware-knowledge/README.md) for scope and portable export.
 
 ### gh-tooling → moved to github-agent-tools
 

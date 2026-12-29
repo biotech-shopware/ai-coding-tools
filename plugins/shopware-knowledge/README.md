@@ -29,11 +29,8 @@ If two copies of `shopware-development` appear, check for an older manual skill 
 The entrypoint selects a mode and topic; examples live beside their owning rules. References do not cap reasoning or investigation. Version-sensitive behavior must be checked against installed source or a matching stable core tag.
 
 - [Skill entrypoint](skills/shopware-development/SKILL.md)
-- [Topic/applicability index](knowledge-index.json)
 - [Changelog](CHANGELOG.md)
-- [Maintenance and validation](AGENTS.md)
-
-The index is maintainer metadata, not an additional runtime classification step. Future filtered retrieval can use the same corpus; the portable skill remains self-contained.
+- [Maintenance](AGENTS.md)
 
 ## License
 
