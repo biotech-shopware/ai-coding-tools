@@ -17,6 +17,7 @@
 
 ### Technical Corrections
 
+- Check every reference statement by statement against Shopware v6.7.15.1 (v6.6.10.30 for 6.6 statements) and correct the 149 of 974 checkable statements that did not match the source, including code examples that failed or misbehaved as written.
 - Correct static cookie-helper use and consent lifecycle behavior; preserve scoped storefront initialization, repeated-component safety, semantic markup, and keyboard/focus requirements.
 - Replace fixed cart-cache TTL/key/invalidation requirements with provider-specific freshness and authority contracts; keep deterministic recalculation and request deduplication.
 - Clarify feature-flag-dependent HTTP cache variation, hash validation, response policy, and reverse-proxy rollout checks. Remove unsupported catalog-size thresholds and mandatory diagnostic-tool installation.
