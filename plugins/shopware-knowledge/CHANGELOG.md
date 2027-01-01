@@ -13,7 +13,7 @@
 
 - Add an "Always Apply" block to `SKILL.md`: ten rules that hold in every mode, each linked to its reference, so they do not depend on which topic is opened.
 - Link every reference directly from `SKILL.md` (`messenger-handlers.md` becomes `29-messenger-handlers.md`) and open every reference over 100 lines with a contents line.
-- Extend the skill description with the terms people use when they ask.
+- Extend the skill description with the terms people use when they ask, and open it with the instruction to load the skill before reading or changing Shopware code. Haiku 5.5 loaded the skill in 0 of 4 review cases before that change and in 4 of 4 after it.
 - Replace duplicate entrypoint descriptions and global execution rules with mode selection and direct relative topic links. Preserve one explicit constraint against limiting reasoning, investigation, or solution breadth.
 - Keep detailed PR/QA and findings templates in task-specific references. Make review depth, runtime validation, report creation, and patch output follow the request and risk rather than a mandatory static-only three-pass format.
 - Preserve enumeration, sibling comparison, source-of-record checks, prior-finding verification, DRY/KISS, coherent changes, and high-impact direction-choice discipline. Assign severity from evidence and impact, not missing-test counts or category labels.
