@@ -12,6 +12,7 @@
 ### Instruction Quality
 
 - Add an "Always Apply" block to `SKILL.md`: ten rules that hold in every mode, each linked to its reference, so they do not depend on which topic is opened.
+- Add a review step and an always-apply rule: check that every core class, interface, and constant the reviewed code uses still exists in the target version. A removed class fails only on the path that uses it, and a `catch` on it silently never matches.
 - Link every reference directly from `SKILL.md` (`messenger-handlers.md` becomes `29-messenger-handlers.md`) and open every reference over 100 lines with a contents line.
 - Extend the skill description with the terms people use when they ask, and open it with the instruction to load the skill before reading or changing Shopware code. Haiku 5.5 loaded the skill in 0 of 4 review cases before that change and in 4 of 4 after it.
 - Replace duplicate entrypoint descriptions and global execution rules with mode selection and direct relative topic links. Preserve one explicit constraint against limiting reasoning, investigation, or solution breadth.
